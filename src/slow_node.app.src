@@ -1,0 +1,15 @@
+{application, slow_node, [
+    {description, "A node that is slow while looking idle"},
+    {vsn, "0.1.0"},
+    {registered, []},
+    {mod, {slow_node_app, []}},
+    {applications, [
+        kernel,
+        stdlib,
+        runtime_tools
+    ]},
+    {env, []},
+    {modules, []},
+    {licenses, ["Apache-2.0"]},
+    {links, []}
+ ]}.
